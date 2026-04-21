@@ -38,3 +38,4 @@ streamlit_cache/
 # Local config
 .env
 .env.local
+.env.production

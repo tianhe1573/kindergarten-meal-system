@@ -55,10 +55,10 @@ CANTEEN_INIT_DATA = [
     ("教师食堂",),
 ]
 
-# 默认管理员账号
+# 默认管理员账号（从环境变量读取，默认值仅用于首次部署）
 DEFAULT_ADMIN = {
-    "account": "admin",
-    "password": "admin123",
+    "account": os.environ.get("KMS_ADMIN_ACCOUNT", "admin"),
+    "password": os.environ.get("KMS_ADMIN_PASSWORD", ""),  # 首次部署需要设置
     "role": "admin",
 }
 
